@@ -47,6 +47,8 @@ Open http://localhost:3000 and sign in:
 
 Keep `npm start` running in its terminal and open a second terminal for everything else. `npm start` runs `node --watch server.js`, so the server restarts by itself whenever you save `server.js`.
 
+The demo data is frozen in time: in the app, today is always Dec 14, 2026. Dates before it count as past, so pick later dates for new roadworks and in your tests.
+
 Can't download Chromium, for example behind a proxy? Skip `npx playwright install chromium` and use a browser that's already installed, see [Browsers](#browsers).
 
 ## Running the tests
@@ -66,10 +68,10 @@ By default the tests use Playwright's own Chromium. To use a browser that's alre
 
 | Shell | Command |
 |---|---|
-| macOS and Linux | `PW_CHANNEL=chrome npx playwright test` |
-| Windows (PowerShell) | `$env:PW_CHANNEL="msedge"; npx playwright test` |
+| macOS and Linux | `export PW_CHANNEL=chrome`, then `npx playwright test` |
+| Windows (PowerShell) | `$env:PW_CHANNEL="msedge"`, then `npx playwright test` |
 
-In PowerShell the variable stays set until you close the terminal.
+The variable stays set until you close the terminal, so every later test command uses that browser too.
 
 ## Copilot, the Playwright MCP server and the agents
 
@@ -101,6 +103,8 @@ The `playwright-test` server and the agents use the browser from `playwright.con
 
 Everything for the hands-on part is in [TASKS.md](TASKS.md): six levels from setup to bug hunt and repair, each with a suggested time, plus bonus tasks and a cheat sheet.
 
+Running a workshop, or stuck after the bug hunt? The `solutions` branch adds a facilitator guide and solution tests. It gives away every bug, so finish Level 4 first.
+
 ## Glossary
 
 Motorway numbers, places and junctions are real names, so the app keeps the German abbreviations in its section names, such as "AD Nuthetal – AS Ludwigsfelde-Ost":
@@ -122,6 +126,7 @@ Motorway numbers, places and junctions are real names, so the app keeps the Germ
 | Port 3000 is in use | Use another port, for example 3001, for both the app and the tests. macOS and Linux: `PORT=3001 npm start` and `PORT=3001 npx playwright test`. PowerShell: `$env:PORT=3001; npm start` and, in the second terminal, `$env:PORT=3001; npx playwright test`. Tell Copilot the new address, http://localhost:3001, add `"env": { "PORT": "3001" }` to the `playwright-test` entry in `.vscode/mcp.json` and restart that server. |
 | The tests can't find a browser | Run `npx playwright install chromium`, or use an installed Chrome or Edge with `PW_CHANNEL`, see [Browsers](#browsers). Behind a proxy, set `HTTPS_PROXY` before `npx playwright install`. |
 | No browser opens for Copilot | The Playwright MCP server uses Google Chrome. Without Chrome, change `--browser chrome` to `--browser msedge` in `.vscode/mcp.json` and restart the server. |
+| No display: Codespaces, dev containers, Linux servers | Add `"--headless"` to the `args` of both servers in `.vscode/mcp.json` and restart them. The tests run headless anyway. For UI mode, run `npx playwright test --ui-port=0` and open the address it prints. |
 | Copilot has no Playwright tools | Is agent mode selected? Is the `playwright` server running? "MCP: List Servers" in the Command Palette shows it. `npm install` must have run first. With Copilot Business or Enterprise, MCP servers must also be allowed by your organization's Copilot policy. |
 | The skills don't show up in the chat | Older VS Code versions don't support skills. Copy the text from `.github/skills/<name>/SKILL.md` into the chat instead. |
 | You want to start over with fresh data | Click "Reset demo data" on the left in the app, or restart the server. |

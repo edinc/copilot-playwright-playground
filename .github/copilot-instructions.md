@@ -4,7 +4,8 @@ The Roadworks Cockpit is a practice app for UI testing with Playwright. All data
 
 ## App
 
-- Start it with `npm start`; the app then runs on http://localhost:3000. Node 20 or newer, no other dependencies. After a change to `server.js` the server restarts by itself, and the demo data is back to its starting state.
+- Start it with `npm start`; the app then runs on http://localhost:3000, unless the user gives you another address. Node 20 or newer, no other dependencies. After a change to `server.js` the server restarts by itself, and the demo data is back to its starting state.
+- In the app, today is always Dec 14, 2026 (`today` in `GET /api/meta`). Dates before it count as past, so use later dates in tests.
 - Server: `server.js` (Node `http`, JSON API under `/api`). Demo data: `data/seed.json`.
 - UI: `public/` with HTML, CSS and JavaScript modules, no build step. The entry point is `public/js/app.js`; the views are in `public/js/views/`.
 - Accounts: `planning` / `planning` registers roadworks. `control` / `control` approves or rejects them.

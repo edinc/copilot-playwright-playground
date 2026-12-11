@@ -6,7 +6,7 @@ disable-model-invocation: true
 ---
 Explore the Roadworks Cockpit with the Playwright MCP server.
 
-1. Open http://localhost:3000 in the Playwright browser. If the app isn't running, start it first with `npm start`.
+1. Open the app in the Playwright browser: the address from the request, otherwise http://localhost:3000. If the app isn't running, start it first with `npm start`.
 2. Sign in with the role from the request. If there is none, use `control`. The password is the same as the username.
 3. Explore the area from the request. If there is none, use the list of roadworks. Don't change any data.
 
