@@ -1,0 +1,823 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T12:23:34.000Z",
+  "title": "Design System: Roadworks Cockpit",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Working Blue",
+        "tonalRamp": [
+          "#000b1f",
+          "#00244d",
+          "#004180",
+          "#1361b2",
+          "#3b83d8",
+          "#5fa8ff",
+          "#a4ccff",
+          "#e4f0ff"
+        ]
+      },
+      "blue-hover": {
+        "role": "primary",
+        "displayName": "Pressed Blue",
+        "tonalRamp": [
+          "#000b1f",
+          "#00244d",
+          "#004180",
+          "#2762a6",
+          "#4984cb",
+          "#6ca8f2",
+          "#a4cdff",
+          "#e4f0ff"
+        ]
+      },
+      "blue-tint": {
+        "role": "primary",
+        "displayName": "Selection Tint",
+        "tonalRamp": [
+          "#060c12",
+          "#1f262d",
+          "#3c434b",
+          "#5a626b",
+          "#7b838c",
+          "#9ea6af",
+          "#c1cad4",
+          "#e7f0fa"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "tonalRamp": [
+          "#040c15",
+          "#1c2630",
+          "#39434e",
+          "#57636e",
+          "#788490",
+          "#9aa7b3",
+          "#becbd8",
+          "#e3f0fe"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "tonalRamp": [
+          "#030c16",
+          "#1a2632",
+          "#364450",
+          "#556370",
+          "#768492",
+          "#98a7b6",
+          "#bbcbda",
+          "#e1f1ff"
+        ]
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Cool Canvas",
+        "tonalRamp": [
+          "#0a0b0d",
+          "#242527",
+          "#414244",
+          "#606163",
+          "#818284",
+          "#a3a5a7",
+          "#c7c9cb",
+          "#edeff1"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Paper White",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#a5a5a5",
+          "#c9c9c9",
+          "#eeeeee"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "#090b0e",
+          "#232528",
+          "#404245",
+          "#5f6165",
+          "#808286",
+          "#a2a5a9",
+          "#c6c9cd",
+          "#eceff3"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Control Edge",
+        "tonalRamp": [
+          "#070c10",
+          "#20262b",
+          "#3d4348",
+          "#5c6268",
+          "#7d838a",
+          "#9fa6ad",
+          "#c3cad1",
+          "#e8eff7"
+        ]
+      },
+      "hover": {
+        "role": "neutral",
+        "displayName": "Hover Gray",
+        "tonalRamp": [
+          "#090b0e",
+          "#222528",
+          "#3f4246",
+          "#5e6265",
+          "#7f8386",
+          "#a2a5a9",
+          "#c6cacd",
+          "#ebeff3"
+        ]
+      },
+      "gray-bg": {
+        "role": "neutral",
+        "displayName": "Quiet Gray",
+        "tonalRamp": [
+          "#090b0d",
+          "#232527",
+          "#404245",
+          "#5f6164",
+          "#808385",
+          "#a2a5a8",
+          "#c6c9cc",
+          "#eceff2"
+        ]
+      },
+      "green": {
+        "role": "status",
+        "displayName": "Forest",
+        "tonalRamp": [
+          "#001004",
+          "#002e12",
+          "#005024",
+          "#1d733d",
+          "#44965d",
+          "#69ba7f",
+          "#8ddfa2",
+          "#c7ffd3"
+        ]
+      },
+      "green-bg": {
+        "role": "status",
+        "displayName": "Mint",
+        "tonalRamp": [
+          "#030e07",
+          "#1a2920",
+          "#37463d",
+          "#55665c",
+          "#76877d",
+          "#98aa9f",
+          "#bccfc3",
+          "#e1f4e8"
+        ]
+      },
+      "amber": {
+        "role": "status",
+        "displayName": "Umber",
+        "tonalRamp": [
+          "#130900",
+          "#352000",
+          "#5b3a00",
+          "#82570e",
+          "#a57938",
+          "#ca9c5b",
+          "#f0c07f",
+          "#ffebd2"
+        ]
+      },
+      "amber-bg": {
+        "role": "status",
+        "displayName": "Cream",
+        "tonalRamp": [
+          "#100a00",
+          "#2d240b",
+          "#4a4128",
+          "#6a6147",
+          "#8c8267",
+          "#afa488",
+          "#d3c9ac",
+          "#f9eed0"
+        ]
+      },
+      "amber-line": {
+        "role": "status",
+        "displayName": "Amber Edge",
+        "tonalRamp": [
+          "#110a00",
+          "#302300",
+          "#533f00",
+          "#795d00",
+          "#a17d00",
+          "#c79f31",
+          "#edc45b",
+          "#ffedc2"
+        ]
+      },
+      "amber-ink": {
+        "role": "status",
+        "displayName": "Deep Umber",
+        "tonalRamp": [
+          "#120900",
+          "#332200",
+          "#563d0b",
+          "#765d2e",
+          "#997e4f",
+          "#bda171",
+          "#e2c594",
+          "#ffeccc"
+        ]
+      },
+      "red": {
+        "role": "status",
+        "displayName": "Signal Red",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0100",
+          "#800200",
+          "#b12015",
+          "#da4a3b",
+          "#ff7461",
+          "#ffb3a7",
+          "#ffe9e5"
+        ]
+      },
+      "red-bg": {
+        "role": "status",
+        "displayName": "Blush",
+        "tonalRamp": [
+          "#120808",
+          "#2e2222",
+          "#4b3e3e",
+          "#6b5d5d",
+          "#8d7e7e",
+          "#b0a1a1",
+          "#d5c5c5",
+          "#fbeaea"
+        ]
+      },
+      "red-line": {
+        "role": "status",
+        "displayName": "Blush Edge",
+        "tonalRamp": [
+          "#1f0001",
+          "#401514",
+          "#613330",
+          "#83524e",
+          "#a7736f",
+          "#cc9590",
+          "#f2b9b4",
+          "#ffe9e6"
+        ]
+      },
+      "red-ink": {
+        "role": "status",
+        "displayName": "Oxblood",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0000",
+          "#791911",
+          "#9e3d32",
+          "#c56052",
+          "#ec8374",
+          "#ffb3a7",
+          "#ffe9e5"
+        ]
+      },
+      "fill-active": {
+        "role": "status-fill",
+        "displayName": "Active Green",
+        "tonalRamp": [
+          "#001004",
+          "#002e14",
+          "#005027",
+          "#00753b",
+          "#299a57",
+          "#54be79",
+          "#7be49c",
+          "#c6ffd5"
+        ],
+        "faces": [
+          "#2f9e5b",
+          "#23794a",
+          "#1b5e3a"
+        ]
+      },
+      "fill-requested": {
+        "role": "status-fill",
+        "displayName": "Review Amber",
+        "tonalRamp": [
+          "#110a00",
+          "#322200",
+          "#563d00",
+          "#7d5b00",
+          "#a77a00",
+          "#d29a00",
+          "#fbbe38",
+          "#ffecca"
+        ],
+        "faces": [
+          "#f0b429",
+          "#c98f0a",
+          "#a87505"
+        ]
+      },
+      "fill-approved": {
+        "role": "status-fill",
+        "displayName": "Approved Blue",
+        "tonalRamp": [
+          "#000c1c",
+          "#002647",
+          "#004477",
+          "#1864a4",
+          "#4087c9",
+          "#64aaef",
+          "#9eceff",
+          "#e2f0ff"
+        ],
+        "faces": [
+          "#3b82c4",
+          "#2c66a0",
+          "#23527f"
+        ]
+      },
+      "fill-draft": {
+        "role": "status-fill",
+        "displayName": "Draft Gray",
+        "tonalRamp": [
+          "#080c0f",
+          "#21262a",
+          "#3e4347",
+          "#5d6267",
+          "#7e8388",
+          "#a0a6ab",
+          "#c4cad0",
+          "#e9eff5"
+        ],
+        "faces": [
+          "#d5dbe1",
+          "#b9c1c9",
+          "#a2abb5"
+        ]
+      },
+      "fill-rejected": {
+        "role": "status-fill",
+        "displayName": "Rejected Gray",
+        "tonalRamp": [
+          "#070b11",
+          "#20262c",
+          "#3d434a",
+          "#5c626a",
+          "#7c838b",
+          "#9fa6ae",
+          "#c3cad3",
+          "#e8eff9"
+        ],
+        "faces": [
+          "#c3cad3",
+          "#a8b1ba",
+          "#8f99a4"
+        ]
+      },
+      "fill-conflict": {
+        "role": "status-fill",
+        "displayName": "Overlap Coral",
+        "tonalRamp": [
+          "#1f0002",
+          "#4d0009",
+          "#800016",
+          "#b60d26",
+          "#de4148",
+          "#ff7270",
+          "#ffb2ae",
+          "#ffe8e7"
+        ],
+        "faces": [
+          "#e5484d",
+          "#c03a3e",
+          "#9e2f33"
+        ]
+      },
+      "asphalt": {
+        "role": "material",
+        "displayName": "Asphalt",
+        "tonalRamp": [
+          "#050c14",
+          "#1d2630",
+          "#39434e",
+          "#58636e",
+          "#78848f",
+          "#9ba7b3",
+          "#becbd7",
+          "#e3f0fd"
+        ]
+      },
+      "work-zone": {
+        "role": "material",
+        "displayName": "Work-Zone Gray",
+        "tonalRamp": [
+          "#050c14",
+          "#1d262f",
+          "#39434d",
+          "#58636d",
+          "#79848f",
+          "#9ba7b2",
+          "#bfcbd7",
+          "#e4f0fc"
+        ]
+      },
+      "beacon-red": {
+        "role": "material",
+        "displayName": "Beacon Red",
+        "tonalRamp": [
+          "#1f0000",
+          "#4d0100",
+          "#800200",
+          "#b80400",
+          "#e43a2b",
+          "#ff7462",
+          "#ffb3a7",
+          "#ffe9e5"
+        ]
+      },
+      "marking-yellow": {
+        "role": "material",
+        "displayName": "Marking Yellow",
+        "tonalRamp": [
+          "#100a00",
+          "#2f2400",
+          "#524000",
+          "#775e00",
+          "#9e7e00",
+          "#c8a000",
+          "#f3c305",
+          "#ffeebd"
+        ]
+      },
+      "lamp-amber": {
+        "role": "material",
+        "displayName": "Lamp Amber",
+        "tonalRamp": [
+          "#120900",
+          "#342100",
+          "#593c00",
+          "#815800",
+          "#ab7700",
+          "#d89700",
+          "#ffbb42",
+          "#ffeccf"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles such as Roadworks and New roadworks."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "The record title in the detail panel; dialog titles use the same size."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Panel and form-section headings (Route view, Conflict check, Location) and the product name."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "The working size for cells, values, alerts, descriptions and navigation."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels and the current rail item."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Button labels; Label at line-height 1."
+      },
+      "compact": {
+        "displayName": "Compact",
+        "purpose": "The controls in the route view head."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Second lines in cells, legends, hints, definition terms, the km scale."
+      },
+      "meta-strong": {
+        "displayName": "Meta Strong",
+        "purpose": "Column headers, badges, the record ID, avatar initials."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "The demo credentials on the sign-in page."
+      }
+    },
+    "shadows": [
+      {
+        "name": "modal",
+        "value": "0 24px 48px -12px rgba(16, 24, 40, 0.35)",
+        "purpose": "The dialog, over an Ink 45% backdrop (rgba(31, 41, 51, 0.45))."
+      },
+      {
+        "name": "toast",
+        "value": "0 8px 20px rgba(16, 24, 40, 0.25)",
+        "purpose": "Toasts."
+      },
+      {
+        "name": "callout",
+        "value": "0 4px 10px rgba(16, 24, 40, 0.2)",
+        "purpose": "The route view callout."
+      },
+      {
+        "name": "skip-link",
+        "value": "0 2px 8px rgba(16, 24, 40, 0.2)",
+        "purpose": "The skip link while it has focus."
+      },
+      {
+        "name": "scene-tag",
+        "value": "0 1px 2px rgba(16, 24, 40, 0.12)",
+        "purpose": "The km and direction tags on the road section."
+      },
+      {
+        "name": "more-below",
+        "value": "0 -10px 12px -8px rgba(16, 24, 40, 0.22)",
+        "purpose": "The detail footer while more content sits below it; fades in over 0.15s."
+      },
+      {
+        "name": "ring-invalid",
+        "value": "0 0 0 1px #b42318",
+        "purpose": "With the Signal Red border, the 2px red edge of an invalid field."
+      },
+      {
+        "name": "ring-outline",
+        "value": "inset 0 0 0 1px #cbd2d9",
+        "purpose": "The Completed badge outline."
+      },
+      {
+        "name": "block-selected",
+        "value": "inset 0 0 0 2px #ffffff",
+        "purpose": "Top face of the selected route view block."
+      },
+      {
+        "name": "block-focus",
+        "value": "inset 0 0 0 2px #0b5cad",
+        "purpose": "Top face of a keyboard-focused route view block."
+      },
+      {
+        "name": "curb-rim",
+        "value": "0 0 0 6px #c9d1d8",
+        "purpose": "Pale curb around the road plane; the route view ribbon uses 0 0 0 5px #d3dae1."
+      }
+    ],
+    "focus": {
+      "name": "focus-ring",
+      "outline": "2px solid #0b5cad",
+      "outlineOffset": "2px",
+      "purpose": "Global :focus-visible ring on every interactive element; Route view blocks use block-focus instead."
+    },
+    "motion": [
+      {
+        "name": "lane-flow",
+        "value": "dash 1.6s linear infinite",
+        "purpose": "Lane separators on the road section flow toward the viewer."
+      },
+      {
+        "name": "lamp-blink",
+        "value": "blink 1.2s steps(2, jump-none) infinite",
+        "purpose": "Warning lamps on the barrier board and in the sign-in diorama."
+      },
+      {
+        "name": "skeleton-shimmer",
+        "value": "shimmer 1.2s linear infinite",
+        "purpose": "Skeleton rows while the table loads."
+      },
+      {
+        "name": "block-lift",
+        "value": "transform 0.2s ease-out",
+        "purpose": "Route view blocks rise 7px on hover, focus and selection."
+      },
+      {
+        "name": "footer-hint",
+        "value": "box-shadow 0.15s",
+        "purpose": "The detail footer shadow fades in and out."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion: reduce)",
+        "purpose": "Stops lane flow, blinking, the shimmer and the block lift."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1366px",
+        "purpose": "max-width. Rail 200px, asides 320px and 340px, table cells 8px 6px, stacked form headings, road section 160px, route view stage 112px."
+      },
+      {
+        "name": "stacked",
+        "value": "1100px",
+        "purpose": "max-width. One-column splits, static asides, sign-in panel without the diorama."
+      }
+    ],
+    "viewports": [
+      {
+        "name": "design",
+        "value": "1440x900"
+      },
+      {
+        "name": "test-default",
+        "value": "1280x720"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action per region: page action, form submit, approval. Rightmost in any button row.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Approve</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 14px; border: 1px solid transparent; border-radius: var(--radius, 8px); font: 600 14px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); white-space: nowrap; cursor: pointer; text-decoration: none; } .ds-btn-primary:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-btn-primary[disabled], .ds-btn-primary[aria-busy=\"true\"] { opacity: 0.6; cursor: progress; } .ds-btn-primary { background: var(--blue, #0b5cad); color: #fff; } .ds-btn-primary:hover { background: var(--blue-hover, #094a8c); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Everything that is not the main action: Sign out, Try again, Reset filters, Save as draft, Cancel in dialogs.",
+      "html": "<button class=\"ds-btn-secondary\" type=\"button\">Save as draft</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 14px; border: 1px solid transparent; border-radius: var(--radius, 8px); font: 600 14px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); white-space: nowrap; cursor: pointer; text-decoration: none; } .ds-btn-secondary:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-btn-secondary[disabled], .ds-btn-secondary[aria-busy=\"true\"] { opacity: 0.6; cursor: progress; } .ds-btn-secondary { background: var(--surface, #fff); color: var(--ink, #1f2933); border-color: var(--line-strong, #cbd2d9); } .ds-btn-secondary:hover { background: var(--bg, #f4f6f8); }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Outlined red for Reject only; never a filled red button.",
+      "html": "<button class=\"ds-btn-danger\" type=\"button\">Reject</button>",
+      "css": ".ds-btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 14px; border: 1px solid transparent; border-radius: var(--radius, 8px); font: 600 14px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); white-space: nowrap; cursor: pointer; text-decoration: none; } .ds-btn-danger:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-btn-danger[disabled], .ds-btn-danger[aria-busy=\"true\"] { opacity: 0.6; cursor: progress; } .ds-btn-danger { background: var(--surface, #fff); color: var(--red, #b42318); border-color: #f1b8b3; } .ds-btn-danger:hover { background: var(--red-bg, #fdecec); }"
+    },
+    {
+      "name": "Form Fields",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Label above, 36px control, optional marker, and the invalid state with a red edge and an inline message.",
+      "html": "<div class=\"ds-fields\"><div class=\"ds-fld\"><label for=\"ds-from\">From km</label><input class=\"ds-ctl\" id=\"ds-from\" inputmode=\"decimal\" value=\"116.0\" autocomplete=\"off\"></div><div class=\"ds-fld\"><label for=\"ds-work-type\">Work type</label><select class=\"ds-ctl\" id=\"ds-work-type\" aria-invalid=\"true\" aria-describedby=\"ds-work-type-err\"><option value=\"\">Please choose</option><option>Resurfacing</option></select><p class=\"ds-err\" id=\"ds-work-type-err\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><circle cx=\"8\" cy=\"8\" r=\"7\" fill=\"#b42318\"/><path d=\"M8 4.5v4.5M8 11v.5\" stroke=\"#fff\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><span>Choose a work type.</span></p></div><div class=\"ds-fld ds-w\"><label for=\"ds-section\">Section <span class=\"ds-opt\">(optional)</span></label><input class=\"ds-ctl\" id=\"ds-section\" placeholder=\"e.g. AS Ludwigsfelde-Ost – AS Genshagen\"></div></div>",
+      "css": ".ds-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; max-width: 560px; font-family: var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); font-variant-numeric: tabular-nums; color: var(--ink, #1f2933); } .ds-fld label { display: block; font-size: 14px; font-weight: 600; line-height: 1.5; margin-bottom: 6px; } .ds-opt { font-weight: 400; color: var(--muted, #52606d); } .ds-w { grid-column: 1 / -1; } .ds-ctl { box-sizing: border-box; width: 100%; height: 36px; border: 1px solid var(--line-strong, #cbd2d9); border-radius: var(--radius, 8px); background: var(--surface, #fff); padding: 0 10px; font: 14px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); color: var(--ink, #1f2933); } .ds-ctl::placeholder { color: #6b7782; } .ds-ctl:hover { border-color: #aab4bf; } .ds-ctl:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-ctl[aria-invalid=\"true\"] { border-color: var(--red, #b42318); box-shadow: 0 0 0 1px var(--red, #b42318); } .ds-err { display: flex; gap: 6px; align-items: flex-start; color: var(--red, #b42318); font-size: 14px; margin: 6px 0 0; } .ds-err svg { flex: none; margin-top: 2px; }"
+    },
+    {
+      "name": "Navigation Rail",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "The left rail on the cool gray canvas: current item in the selection tint, the Review queue count as an amber pill, the full-label reset action below a divider.",
+      "html": "<nav class=\"ds-rail\" aria-label=\"Main navigation\"><a href=\"#\" aria-current=\"page\"><svg width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M9 2 5 15h8L9 2ZM3 16h12M6.5 10h5\"/></svg>Roadworks</a><a href=\"#\"><svg width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M3 9.5 7 13l8-8\"/></svg>Review queue<span class=\"ds-count\">4</span></a><a href=\"#\"><svg width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><circle cx=\"9\" cy=\"9\" r=\"7\"/><path d=\"M9 5.5v7M5.5 9h7\"/></svg>New roadworks</a><hr><button class=\"ds-railbtn\" type=\"button\"><svg width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" aria-hidden=\"true\"><path d=\"M3 9a6 6 0 1 0 2-4.5M3 3v3.5h3.5\"/></svg>Reset demo data</button></nav>",
+      "css": ".ds-rail { width: 220px; padding: 16px 12px; background: var(--bg, #f4f6f8); border-right: 1px solid var(--line, #e4e7eb); font-family: var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); } .ds-rail a { display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: var(--radius, 8px); color: var(--ink, #1f2933); text-decoration: none; font-size: 14px; } .ds-rail a:hover { background: #e9edf1; } .ds-rail a[aria-current=\"page\"] { background: var(--blue-tint, #e8f1fb); color: var(--blue, #0b5cad); font-weight: 600; } .ds-rail a:focus-visible, .ds-railbtn:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-rail svg { flex: none; } .ds-count { margin-left: auto; background: var(--amber-bg, #fff4d6); color: var(--amber, #7a5000); border-radius: 999px; padding: 0 8px; font-size: 12px; font-weight: 600; } .ds-rail hr { border: 0; border-top: 1px solid var(--line, #e4e7eb); margin: 12px 4px; } .ds-railbtn { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 40px; padding: 8px 12px; border: 0; border-radius: var(--radius, 8px); background: none; color: var(--muted, #52606d); font: 14px/1.3 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); cursor: pointer; text-align: left; } .ds-railbtn:hover { background: #e9edf1; color: var(--ink, #1f2933); }"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "refersTo": "badge-active",
+      "description": "Every status as dark text on its own tint, with a 6px dot and a label; Completed is outlined.",
+      "html": "<div class=\"ds-badges\"><span class=\"ds-badge ds-b-active\">Active</span><span class=\"ds-badge ds-b-requested\">In review</span><span class=\"ds-badge ds-b-approved\">Approved</span><span class=\"ds-badge ds-b-draft\">Draft</span><span class=\"ds-badge ds-b-completed\">Completed</span><span class=\"ds-badge ds-b-rejected\">Rejected</span></div>",
+      "css": ".ds-badges { display: flex; flex-wrap: wrap; gap: 8px; } .ds-badge { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 2px 10px 2px 8px; font: 600 12px/1.5 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); white-space: nowrap; } .ds-badge::before { content: \"\"; width: 6px; height: 6px; border-radius: 50%; background: currentColor; } .ds-b-active { background: var(--green-bg, #e3f6ea); color: var(--green, #0f6b35); } .ds-b-requested { background: var(--amber-bg, #fff4d6); color: var(--amber, #7a5000); } .ds-b-approved { background: var(--blue-tint, #e8f1fb); color: var(--blue, #0b5cad); } .ds-b-draft { background: var(--gray-bg, #eef1f4); color: var(--muted, #52606d); } .ds-b-completed { background: transparent; color: var(--muted, #52606d); box-shadow: inset 0 0 0 1px var(--line-strong, #cbd2d9); } .ds-b-rejected { background: var(--red-bg, #fdecec); color: var(--red, #b42318); }"
+    },
+    {
+      "name": "Roadworks Table",
+      "kind": "custom",
+      "refersTo": "table-cell",
+      "description": "Underline status filter over the table panel: sortable headers, two-line cells, the selected row in the selection tint, a count footer.",
+      "html": "<div class=\"ds-list\"><div class=\"ds-toolbar\"><div class=\"ds-statusfilter\" role=\"group\" aria-label=\"Filter by status\"><button type=\"button\" aria-pressed=\"true\">All <span class=\"ds-n\">13</span></button><button type=\"button\" aria-pressed=\"false\">In review <span class=\"ds-n\">4</span></button><button type=\"button\" aria-pressed=\"false\">Active <span class=\"ds-n\">3</span></button><button type=\"button\" aria-pressed=\"false\">Approved <span class=\"ds-n\">2</span></button></div></div><div class=\"ds-tablepanel\"><table class=\"ds-table\"><caption class=\"ds-sr\">Roadworks, sorted by No., ascending</caption><thead><tr><th scope=\"col\" aria-sort=\"ascending\"><button class=\"ds-sort\" type=\"button\">No.</button></th><th scope=\"col\"><button class=\"ds-sort\" type=\"button\">Motorway</button></th><th scope=\"col\">Section</th><th scope=\"col\">Work type</th><th scope=\"col\"><button class=\"ds-sort\" type=\"button\">Period</button></th><th scope=\"col\">Status</th></tr></thead><tbody><tr><td class=\"ds-id\"><a href=\"#\">RW-26-0412</a></td><td>A 10<span class=\"ds-sub\">towards AK Schönefeld</span></td><td>km 112.4–118.0<span class=\"ds-sub\">AD Potsdam – AS Ludwigsfelde-Ost</span></td><td>Resurfacing</td><td><span class=\"ds-nowrap\">Dec 7–Dec 19</span><span class=\"ds-sub\">24/7</span></td><td><span class=\"ds-badge ds-b-active\">Active</span></td></tr><tr aria-current=\"true\"><td class=\"ds-id\"><a href=\"#\">RW-26-0415</a></td><td>A 10<span class=\"ds-sub\">towards AK Schönefeld</span></td><td>km 115.0–120.6<span class=\"ds-sub\">AD Nuthetal – AS Ludwigsfelde-Ost</span></td><td>Crash barrier renewal</td><td><span class=\"ds-nowrap\">Dec 15–Dec 17</span><span class=\"ds-sub\">Night 20:00–5:00</span></td><td><span class=\"ds-badge ds-b-requested\">In review</span><span class=\"ds-warn\" role=\"img\" aria-label=\"Conflict\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 1.5 15 14H1L8 1.5Z\" fill=\"#e0a100\"/><path d=\"M8 6v4M8 11.8v.2\" stroke=\"#1f2933\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg></span></td></tr></tbody></table><div class=\"ds-tfoot\">2 roadworks</div></div></div>",
+      "css": ".ds-list { max-width: 820px; font-family: var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); font-variant-numeric: tabular-nums; color: var(--ink, #1f2933); } .ds-toolbar { display: flex; align-items: flex-end; border-bottom: 1px solid var(--line, #e4e7eb); margin: 0 0 14px; } .ds-statusfilter { display: flex; gap: 2px; flex-wrap: wrap; } .ds-statusfilter button { background: none; border: 0; border-bottom: 2px solid transparent; padding: 10px; margin-bottom: -1px; font: 14px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); color: var(--muted, #52606d); cursor: pointer; white-space: nowrap; } .ds-statusfilter button:hover { color: var(--ink, #1f2933); } .ds-statusfilter button:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-statusfilter button[aria-pressed=\"true\"] { color: var(--blue, #0b5cad); border-bottom-color: var(--blue, #0b5cad); font-weight: 600; } .ds-n { margin-left: 2px; color: var(--muted, #52606d); font-weight: 400; } .ds-tablepanel { background: var(--surface, #fff); border: 1px solid var(--line, #e4e7eb); border-radius: var(--radius, 8px); overflow-x: auto; } .ds-table { width: 100%; border-collapse: collapse; } .ds-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } .ds-table th { text-align: left; font-size: 12px; font-weight: 600; color: var(--muted, #52606d); padding: 10px 12px; border-bottom: 1px solid var(--line, #e4e7eb); white-space: nowrap; } .ds-sort { background: none; border: 0; padding: 0; font: inherit; color: inherit; cursor: pointer; display: inline-flex; gap: 4px; align-items: center; } .ds-sort:hover { color: var(--ink, #1f2933); } .ds-sort:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-sort::after { content: \"↕\"; content: \"↕\" / \"\"; font-size: 11px; color: #9aa5b1; } .ds-table th[aria-sort=\"ascending\"] .ds-sort::after { content: \"↑\"; content: \"↑\" / \"\"; color: var(--blue, #0b5cad); } .ds-table th[aria-sort=\"descending\"] .ds-sort::after { content: \"↓\"; content: \"↓\" / \"\"; color: var(--blue, #0b5cad); } .ds-table td { padding: 10px 12px; border-bottom: 1px solid var(--line, #e4e7eb); vertical-align: top; font-size: 14px; line-height: 1.5; } .ds-table tbody tr { cursor: pointer; } .ds-table tbody tr:hover td { background: #f8fafc; } .ds-table tbody tr[aria-current=\"true\"] td { background: var(--blue-tint, #e8f1fb); } .ds-table tbody tr:last-child td { border-bottom: 0; } .ds-sub { display: block; color: var(--muted, #52606d); font-size: 12px; } .ds-nowrap { white-space: nowrap; } .ds-id a { font-weight: 600; color: var(--ink, #1f2933); text-decoration: none; white-space: nowrap; } .ds-id a:hover { color: var(--blue, #0b5cad); text-decoration: underline; } .ds-id a:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-warn { display: inline-block; vertical-align: -3px; margin-left: 6px; } .ds-tfoot { padding: 10px 12px; color: var(--muted, #52606d); font-size: 14px; border-top: 1px solid var(--line, #e4e7eb); } .ds-badge { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 2px 10px 2px 8px; font: 600 12px/1.5 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); white-space: nowrap; } .ds-badge::before { content: \"\"; width: 6px; height: 6px; border-radius: 50%; background: currentColor; } .ds-b-active { background: var(--green-bg, #e3f6ea); color: var(--green, #0f6b35); } .ds-b-requested { background: var(--amber-bg, #fff4d6); color: var(--amber, #7a5000); } .ds-b-approved { background: var(--blue-tint, #e8f1fb); color: var(--blue, #0b5cad); } .ds-b-draft { background: var(--gray-bg, #eef1f4); color: var(--muted, #52606d); } .ds-b-completed { background: transparent; color: var(--muted, #52606d); box-shadow: inset 0 0 0 1px var(--line-strong, #cbd2d9); } .ds-b-rejected { background: var(--red-bg, #fdecec); color: var(--red, #b42318); }"
+    },
+    {
+      "name": "Detail Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "The aside beside the table: ID and badge, title, location line, conflict alert, facts, and the decision footer that stays in view with a soft shadow while more content sits below.",
+      "html": "<aside class=\"ds-detail ds-more\" aria-label=\"Details for RW-26-0415\"><div class=\"ds-d-scroll\"><div class=\"ds-d-head\"><div class=\"ds-d-row\"><span class=\"ds-d-id\">RW-26-0415</span><span class=\"ds-badge ds-b-requested\">In review</span></div><h2>Crash barrier renewal</h2><div class=\"ds-d-where\">A 10 · km 115.0–120.6 · towards AK Schönefeld</div></div><div class=\"ds-alert\" role=\"note\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 16 16\" aria-hidden=\"true\"><path d=\"M8 1.5 15 14H1L8 1.5Z\" fill=\"#e0a100\"/><path d=\"M8 6v4M8 11.8v.2\" stroke=\"#1f2933\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg><div><b>Conflict with RW-26-0412</b>Overlap on km 115.0–118.0 from Dec 15 to Dec 17 <a href=\"#\">Show</a></div></div><dl><div class=\"ds-w\"><dt>Section</dt><dd>AD Nuthetal – AS Ludwigsfelde-Ost</dd></div><div><dt>Period</dt><dd>Dec 15–Dec 17, 2026</dd></div><div><dt>Working hours</dt><dd>Night 20:00–5:00</dd></div><div><dt>Traffic management</dt><dd>1 lane closed</dd></div></dl></div><div class=\"ds-d-foot\"><button class=\"ds-btn-danger\" type=\"button\">Reject</button><button class=\"ds-btn-primary\" type=\"button\">Approve</button></div></aside>",
+      "css": ".ds-detail { width: 380px; display: flex; flex-direction: column; background: var(--surface, #fff); border: 1px solid var(--line, #e4e7eb); border-radius: var(--radius, 8px); font-family: var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); font-variant-numeric: tabular-nums; color: var(--ink, #1f2933); line-height: 1.5; } .ds-d-scroll { max-height: 270px; overflow-y: auto; padding-bottom: 14px; } .ds-d-head { padding: 14px 16px 12px; } .ds-d-row { display: flex; align-items: center; gap: 8px; } .ds-d-id { font-size: 12px; font-weight: 600; color: var(--muted, #52606d); } .ds-d-head h2 { margin: 4px 0 2px; font-size: 18px; line-height: 24px; font-weight: 600; } .ds-d-where { color: var(--muted, #52606d); font-size: 14px; } .ds-alert { margin: 0 16px; padding: 10px 12px; display: grid; grid-template-columns: 20px 1fr; gap: 10px; background: var(--amber-bg, #fff4d6); border: 1px solid var(--amber-line, #f0c75e); border-radius: var(--radius, 8px); color: #4d3500; font-size: 14px; } .ds-alert b { display: block; } .ds-alert a { color: var(--blue, #0b5cad); } .ds-alert a:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-detail dl { margin: 12px 0 0; padding: 0 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; } .ds-detail dt { font-size: 12px; color: var(--muted, #52606d); } .ds-detail dd { margin: 0; font-size: 14px; } .ds-detail .ds-w { grid-column: 1 / -1; } .ds-d-foot { position: relative; display: flex; gap: 8px; justify-content: flex-end; padding: 12px 16px; border-top: 1px solid var(--line, #e4e7eb); background: var(--surface, #fff); border-radius: 0 0 var(--radius, 8px) var(--radius, 8px); transition: box-shadow 0.15s; } .ds-detail.ds-more .ds-d-foot { box-shadow: 0 -10px 12px -8px rgba(16, 24, 40, 0.22); } .ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 14px; border: 1px solid transparent; border-radius: var(--radius, 8px); font: 600 14px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); white-space: nowrap; cursor: pointer; text-decoration: none; } .ds-btn-primary:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-btn-primary[disabled], .ds-btn-primary[aria-busy=\"true\"] { opacity: 0.6; cursor: progress; } .ds-btn-primary { background: var(--blue, #0b5cad); color: #fff; } .ds-btn-primary:hover { background: var(--blue-hover, #094a8c); } .ds-btn-danger { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 36px; padding: 0 14px; border: 1px solid transparent; border-radius: var(--radius, 8px); font: 600 14px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); white-space: nowrap; cursor: pointer; text-decoration: none; } .ds-btn-danger:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-btn-danger[disabled], .ds-btn-danger[aria-busy=\"true\"] { opacity: 0.6; cursor: progress; } .ds-btn-danger { background: var(--surface, #fff); color: var(--red, #b42318); border-color: #f1b8b3; } .ds-btn-danger:hover { background: var(--red-bg, #fdecec); } .ds-badge { display: inline-flex; align-items: center; gap: 6px; border-radius: 999px; padding: 2px 10px 2px 8px; font: 600 12px/1.5 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); white-space: nowrap; } .ds-badge::before { content: \"\"; width: 6px; height: 6px; border-radius: 50%; background: currentColor; } .ds-b-active { background: var(--green-bg, #e3f6ea); color: var(--green, #0f6b35); } .ds-b-requested { background: var(--amber-bg, #fff4d6); color: var(--amber, #7a5000); } .ds-b-approved { background: var(--blue-tint, #e8f1fb); color: var(--blue, #0b5cad); } .ds-b-draft { background: var(--gray-bg, #eef1f4); color: var(--muted, #52606d); } .ds-b-completed { background: transparent; color: var(--muted, #52606d); box-shadow: inset 0 0 0 1px var(--line-strong, #cbd2d9); } .ds-b-rejected { background: var(--red-bg, #fdecec); color: var(--red, #b42318); }"
+    },
+    {
+      "name": "Route View",
+      "kind": "custom",
+      "refersTo": "segment",
+      "description": "One motorway as a tilted 3D ribbon: a block per roadworks, colored by status, as high as the lanes it closes, a red cap over the overlap, and the dark callout over the selected block.",
+      "html": "<section class=\"ds-rv\" aria-labelledby=\"ds-rv-title\"><div class=\"ds-rv-head\"><h2 id=\"ds-rv-title\">Route view</h2><select class=\"ds-rv-ctl\" aria-label=\"Motorway in route view\"><option>A 10</option><option>A 2</option></select><span class=\"ds-rv-sub\">Berlin Ring · km 107–129</span><div class=\"ds-seg\" role=\"group\" aria-label=\"Route view range\"><button type=\"button\" aria-pressed=\"true\">Section</button><button type=\"button\" aria-pressed=\"false\">Whole route</button></div><button class=\"ds-rv-ghost\" type=\"button\" aria-expanded=\"true\">Hide</button></div><div class=\"ds-rv-stage\"><div class=\"ds-ribbon\" role=\"group\" aria-label=\"Route view A 10, km 107 to 129\"><i class=\"ds-ticks\"></i><i class=\"ds-mid\"></i><i class=\"ds-dash\" style=\"top:25%\"></i><i class=\"ds-dash\" style=\"top:75%\"></i><button class=\"ds-blk\" type=\"button\" aria-pressed=\"false\" aria-label=\"RW-26-0412, km 112.4 to 118.0, towards AK Schönefeld, Active\" style=\"left:24.55%;width:25.45%;top:54%;height:18%;--h:26px;--c:#2f9e5b;--c2:#23794a;--c3:#1b5e3a\"><span class=\"ds-lift\"><b class=\"ds-l\"></b><b class=\"ds-r\"></b><b class=\"ds-f\"></b><b class=\"ds-t\"></b></span></button><button class=\"ds-blk\" type=\"button\" aria-pressed=\"true\" aria-label=\"RW-26-0415, km 115.0 to 120.6, towards AK Schönefeld, In review\" style=\"left:36.36%;width:25.45%;top:74%;height:18%;--h:26px;--c:#f0b429;--c2:#c98f0a;--c3:#a87505\"><span class=\"ds-lift\"><b class=\"ds-l\"></b><b class=\"ds-r\"></b><b class=\"ds-f\"></b><b class=\"ds-t\"></b></span></button><span class=\"ds-blk\" aria-hidden=\"true\" style=\"left:36.36%;width:13.64%;top:54%;height:38%;--h:8px;--z:26px;--c:#e5484d;--c2:#c03a3e;--c3:#9e2f33\"><span class=\"ds-lift\"><b class=\"ds-l\"></b><b class=\"ds-r\"></b><b class=\"ds-f\"></b><b class=\"ds-t\"></b></span></span></div><div class=\"ds-callout\" aria-hidden=\"true\" style=\"left:49%;top:60px\">RW-26-0415 · km 115.0–120.6 · Conflict</div></div><div class=\"ds-rv-scale\" aria-hidden=\"true\"><span style=\"left:13.64%\">km 110</span><span style=\"left:36.36%\">km 115</span><span style=\"left:59.09%\">km 120</span><span style=\"left:81.82%\">km 125</span><span style=\"left:100%;transform:translateX(-100%)\">km 129</span></div><div class=\"ds-rv-foot\"><div class=\"ds-legend\"><span><i style=\"background:#2f9e5b\"></i>Active</span><span><i style=\"background:#f0b429\"></i>In review</span><span><i style=\"background:#3b82c4\"></i>Approved</span><span><i style=\"background:#e5484d\"></i>Overlap</span><span><i style=\"background:#c3cad3\"></i>Rejected</span></div><span class=\"ds-rv-note\">2 roadworks in view · Height = closed lanes · Front: towards AK Schönefeld</span></div></section>",
+      "css": ".ds-rv { width: 760px; max-width: 100%; background: var(--surface, #fff); border: 1px solid var(--line, #e4e7eb); border-radius: var(--radius, 8px); font-family: var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); font-variant-numeric: tabular-nums; color: var(--ink, #1f2933); } .ds-rv-head { display: flex; align-items: center; gap: 12px; padding: 8px 12px 0 16px; } .ds-rv-head h2 { margin: 0; font-size: 15px; font-weight: 600; } .ds-rv-ctl { height: 32px; padding: 0 8px; border: 1px solid var(--line-strong, #cbd2d9); border-radius: var(--radius, 8px); background: var(--surface, #fff); font: 13px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); color: var(--ink, #1f2933); } .ds-rv-sub { flex: 1 1 auto; min-width: 0; color: var(--muted, #52606d); font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } .ds-seg { flex: none; display: inline-flex; border: 1px solid var(--line-strong, #cbd2d9); border-radius: var(--radius, 8px); overflow: hidden; } .ds-seg button { background: var(--surface, #fff); border: 0; padding: 0 10px; height: 30px; font: 13px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); color: var(--muted, #52606d); cursor: pointer; } .ds-seg button + button { border-left: 1px solid var(--line-strong, #cbd2d9); } .ds-seg button:hover { color: var(--ink, #1f2933); } .ds-seg button[aria-pressed=\"true\"] { background: var(--blue-tint, #e8f1fb); color: var(--blue, #0b5cad); font-weight: 600; } .ds-rv-ghost { flex: none; height: 32px; padding: 0 8px; border: 1px solid transparent; border-radius: var(--radius, 8px); background: transparent; font: 13px/1 var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); color: var(--muted, #52606d); cursor: pointer; } .ds-rv-ghost:hover { background: #e9edf1; color: var(--ink, #1f2933); } .ds-rv-ctl:focus-visible, .ds-seg button:focus-visible, .ds-rv-ghost:focus-visible { outline: 2px solid var(--blue, #0b5cad); outline-offset: 2px; } .ds-rv-stage { position: relative; height: 132px; margin: 0 16px; perspective: 640px; perspective-origin: 50% -70%; } .ds-ribbon { position: absolute; left: 0; right: 0; bottom: 20px; height: 64px; transform-origin: 50% 100%; transform: rotateX(57deg); transform-style: preserve-3d; background: var(--asphalt, #58636e); border-radius: 3px; box-shadow: 0 0 0 5px #d3dae1; } .ds-ribbon > i { position: absolute; display: block; } .ds-ticks { left: 0; right: 0; top: -5px; bottom: -5px; background: repeating-linear-gradient(90deg, rgba(31, 41, 51, 0.25) 0 1px, transparent 1px calc(100% / 22)); } .ds-mid { left: 0; right: 0; top: calc(50% - 1px); height: 2px; background: #c9d1d8; } .ds-dash { left: 0; right: 0; height: 2px; background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.8) 0 8px, transparent 8px 20px); } .ds-blk { position: absolute; transform-style: preserve-3d; border: 0; padding: 0; background: none; cursor: pointer; --z: 0px; } .ds-lift { position: absolute; inset: 0; transform-style: preserve-3d; transform: translateZ(var(--z)); transition: transform 0.2s ease-out; } .ds-blk:hover .ds-lift, .ds-blk:focus-visible .ds-lift, .ds-blk[aria-pressed=\"true\"] .ds-lift { transform: translateZ(calc(var(--z) + 7px)); } .ds-blk b { position: absolute; display: block; } .ds-t { inset: 0; transform: translateZ(var(--h)); background: var(--c); } .ds-f { left: 0; right: 0; top: 100%; height: var(--h); transform-origin: top; transform: rotateX(90deg); background: var(--c2); } .ds-l { top: 0; bottom: 0; right: 100%; width: var(--h); transform-origin: right; transform: rotateY(90deg); background: var(--c3); } .ds-r { top: 0; bottom: 0; left: 100%; width: var(--h); transform-origin: left; transform: rotateY(-90deg); background: var(--c3); } .ds-blk[aria-pressed=\"true\"] .ds-t { box-shadow: inset 0 0 0 2px #fff; } .ds-blk:focus-visible { outline: none; } .ds-blk:focus-visible .ds-t { box-shadow: inset 0 0 0 2px var(--blue, #0b5cad); } .ds-callout { position: absolute; z-index: 2; transform: translate(-50%, -100%); font-size: 12px; line-height: 1.35; background: var(--ink, #1f2933); color: #fff; padding: 5px 8px; border-radius: 6px; white-space: nowrap; pointer-events: none; box-shadow: 0 4px 10px rgba(16, 24, 40, 0.2); } .ds-callout::after { content: \"\"; position: absolute; left: 50%; bottom: -5px; margin-left: -5px; border: 5px solid transparent; border-bottom: 0; border-top-color: var(--ink, #1f2933); } .ds-rv-scale { position: relative; height: 18px; margin: 0 16px; font-size: 12px; color: var(--muted, #52606d); } .ds-rv-scale span { position: absolute; transform: translateX(-50%); white-space: nowrap; } .ds-rv-foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px 12px; padding: 2px 16px 12px; } .ds-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12px; color: var(--muted, #52606d); } .ds-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -2px; margin-right: 6px; } .ds-rv-note { font-size: 12px; color: var(--muted, #52606d); } @media (prefers-reduced-motion: reduce) { .ds-lift { transition: none; } }"
+    },
+    {
+      "name": "Road Section",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "The perspective road from Start (near) to End (far): closed lane in work-zone stripes, yellow temporary line, guide beacons, barrier trailer board with blinking lamps, overlap hatched in beacon red, km and direction tags.",
+      "html": "<div class=\"ds-roadbox\"><div class=\"ds-road\" role=\"img\" aria-label=\"3D view A 10 towards AK Schönefeld: 1 of 3 lanes closed from km 115.0 to 120.6, overlap with RW-26-0412 on km 115.0 to 118.0\"><div class=\"ds-ground\"></div><div class=\"ds-plane\"><i class=\"ds-guard\"></i><i class=\"ds-edge\" style=\"left:0\"></i><i class=\"ds-shoulder\" style=\"left:84.51%;width:15.49%\"></i><i class=\"ds-work\" style=\"left:56.34%;width:28.17%;top:9.68%;height:80.64%\"></i><i class=\"ds-hatch\" style=\"left:56.34%;width:28.17%;top:47.12%;height:43.2%\"></i><i class=\"ds-sep\" style=\"left:calc(28.17% - 1.5px)\"></i><i class=\"ds-sep\" style=\"left:calc(56.34% - 1.5px)\"></i><i class=\"ds-edge\" style=\"left:calc(84.51% - 1.5px)\"></i><i class=\"ds-yellow\" style=\"left:calc(56.34% - 2px);top:9.68%;height:80.64%\"></i><i class=\"ds-beacon\" style=\"left:calc(56.34% + 1px);top:calc(14.72% - 26px)\"></i><i class=\"ds-beacon\" style=\"left:calc(56.34% + 1px);top:calc(24.8% - 26px)\"></i><i class=\"ds-beacon\" style=\"left:calc(56.34% + 1px);top:calc(34.88% - 26px)\"></i><i class=\"ds-beacon\" style=\"left:calc(56.34% + 1px);top:calc(44.96% - 26px)\"></i><i class=\"ds-beacon\" style=\"left:calc(56.34% + 1px);top:calc(55.04% - 26px)\"></i><i class=\"ds-beacon\" style=\"left:calc(56.34% + 1px);top:calc(65.12% - 26px)\"></i><i class=\"ds-beacon\" style=\"left:calc(56.34% + 1px);top:calc(75.2% - 26px)\"></i><i class=\"ds-beacon\" style=\"left:calc(56.34% + 1px);top:calc(85.28% - 26px)\"></i><i class=\"ds-board\" style=\"left:59.72%;width:21.41%;top:calc(93.32% - 44px)\"></i><i class=\"ds-car\" style=\"left:5.63%;width:16.9%;top:calc(72% - 17px)\"></i><i class=\"ds-car ds-car-blue\" style=\"left:33.8%;width:16.9%;top:calc(38% - 17px)\"></i></div><span class=\"ds-tag ds-tag-far\">End km 120.6</span><span class=\"ds-tag ds-tag-near\">Start km 115.0</span><span class=\"ds-tag ds-tag-dir\">towards AK Schönefeld</span></div><div class=\"ds-road-legend\"><span><i style=\"background:repeating-linear-gradient(-45deg,#d92d20 0 3px,#fff 3px 6px)\"></i>Guide beacons</span><span><i style=\"background:#77828d\"></i>Work zone</span><span><i style=\"background:repeating-linear-gradient(-45deg,#d92d20 0 3px,rgba(217,45,32,.3) 3px 6px)\"></i>Overlap</span></div></div>",
+      "css": ".ds-roadbox { width: 348px; font-family: var(--font, \"Segoe UI\", system-ui, -apple-system, Roboto, \"Helvetica Neue\", Arial, sans-serif); font-variant-numeric: tabular-nums; } .ds-road { position: relative; height: 180px; border-radius: var(--radius, 8px); overflow: hidden; perspective: 430px; perspective-origin: 50% -12%; background: linear-gradient(180deg, #d4dee8 0%, #e8edf2 40%, #d9e2d6 41%, #e6ece2 100%); } .ds-ground, .ds-plane { position: absolute; left: 50%; bottom: -4px; height: 540px; transform-origin: 50% 100%; transform: rotateX(74deg); } .ds-ground { width: 900px; margin-left: -450px; background: linear-gradient(90deg, #cdd8c8, #dfe6da 30%, #dfe6da 70%, #cdd8c8); } .ds-plane { width: 236px; margin-left: -118px; background: var(--asphalt, #58636e); transform-style: preserve-3d; box-shadow: 0 0 0 6px #c9d1d8; } .ds-plane i { position: absolute; display: block; } .ds-guard { left: -7px; top: 0; width: 12px; height: 100%; transform-origin: 0 50%; transform: rotateY(-90deg); background: linear-gradient(90deg, #8e99a5 0 25%, #c5cdd5 25% 55%, #9aa5b0 55% 70%, #c5cdd5 70%); } .ds-sep { top: 0; bottom: 0; width: 3px; background: repeating-linear-gradient(to bottom, rgba(255, 255, 255, 0.92) 0 26px, transparent 26px 60px); animation: ds-dash 1.6s linear infinite; } .ds-edge { top: 0; bottom: 0; width: 3px; background: rgba(255, 255, 255, 0.92); } .ds-shoulder { top: 0; bottom: 0; background: #646f7a; } .ds-work { background: repeating-linear-gradient(0deg, #77828d 0 5px, #6e7984 5px 10px); } .ds-hatch { background: repeating-linear-gradient(-45deg, rgba(217, 45, 32, 0.95) 0 7px, rgba(217, 45, 32, 0.3) 7px 14px); } .ds-yellow { width: 4px; background: #f2c200; } .ds-beacon { width: 7px; height: 26px; transform-origin: 50% 100%; transform: rotateX(-90deg); border-radius: 1px; background: repeating-linear-gradient(-45deg, #d92d20 0 5px, #fff 5px 10px); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2); } .ds-board { height: 44px; transform-origin: 50% 100%; transform: rotateX(-90deg); border: 2px solid #2b2f33; border-radius: 2px; background: repeating-linear-gradient(-45deg, #d92d20 0 6px, #fff 6px 12px); } .ds-board::before { content: \"\"; position: absolute; left: 50%; top: 50%; width: 20px; height: 20px; margin: -10px 0 0 -10px; border-radius: 50%; box-shadow: 0 0 0 2px #fff; background: #0b5cad url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M12 4 5 11M5 6v5h5' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E\") center / 14px no-repeat; } .ds-board::after { content: \"\"; position: absolute; left: 0; right: 0; top: -9px; height: 7px; animation: ds-blink 1.2s steps(2, jump-none) infinite; background: radial-gradient(circle at 12% 50%, #ffb300 3px, transparent 3.5px), radial-gradient(circle at 88% 50%, #ffb300 3px, transparent 3.5px); } .ds-car { height: 17px; transform-origin: 50% 100%; transform: rotateX(-90deg); background: linear-gradient(#3c4753, #2a333d); border-radius: 5px 5px 2px 2px; } .ds-car::before, .ds-car::after { content: \"\"; position: absolute; bottom: 5px; width: 22%; height: 3px; border-radius: 1px; background: #ef4444; } .ds-car::before { left: 8%; } .ds-car::after { right: 8%; } .ds-car-blue { background: linear-gradient(#2a6fb5, #0b5cad); } .ds-tag { position: absolute; font-size: 12px; line-height: 18px; padding: 0 7px; border-radius: 999px; background: rgba(255, 255, 255, 0.92); color: var(--ink, #1f2933); box-shadow: 0 1px 2px rgba(16, 24, 40, 0.12); white-space: nowrap; } .ds-tag-near { left: 8px; bottom: 8px; } .ds-tag-far { left: 50%; top: 8px; transform: translateX(-50%); } .ds-tag-dir { right: 8px; bottom: 8px; max-width: 62%; overflow: hidden; text-overflow: ellipsis; } .ds-road-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; font-size: 12px; color: var(--muted, #52606d); } .ds-road-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -2px; margin-right: 6px; } @keyframes ds-dash { to { background-position: 0 60px; } } @keyframes ds-blink { 50% { opacity: 0.2; } } @media (prefers-reduced-motion: reduce) { .ds-sep, .ds-board::after { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Ledger with a Road View",
+    "overview": "A calm, familiar internal tool where nothing needs explaining. It follows the category standard for admin tools on purpose: a white top bar, a cool gray navigation rail, white panels with hairline borders, one blue, and the table first with the details beside it. Density is moderate (36px controls, 14px text) and tuned so a 1280 × 720 window still shows the filters, the table and the decision buttons.\n\nThe road view is the one extension of that canon, and every piece of it is functional. Depth is spent only where it shows what a table can't: the road section in the detail panel shows which lanes close and where the beacons and the barrier trailer stand; the route view ribbon shows where works sit along the motorway, how many lanes they close (block height) and where they overlap (a red cap); the form's preview draws the new section as a translucent blue volume over existing works. The isometric diorama on the sign-in page is the only decorative scene, and its caption says it's a synthetic illustration.\n\nThe app is unofficial and its data is synthetic: no operator name or logo anywhere, and \"Demo data\" stays visible in the top bar, on the sign-in page and on the reset action. Confirmed rejections: controls with no feature behind them, advice the data can't back, and WebGL.",
+    "keyCharacteristics": [
+      "Flat white panels with 1px hairlines on a cool gray canvas; shadows only on floating layers.",
+      "One blue for action, focus, selection and the user's own new section.",
+      "Status as dark text on its own tint in the interface; saturated fills only inside the 3D views.",
+      "System UI type (Segoe UI stack) at a 14px working size, with tabular numerals throughout.",
+      "One 8px radius; pills for status, counts and labels.",
+      "Functional CSS 3D road views with full-sentence text equivalents; one captioned decorative diorama.",
+      "Designed at 1440 × 900, verified at 1280 × 720; reduced motion stops every animation."
+    ],
+    "rules": [
+      {
+        "name": "The One Blue Rule",
+        "body": "Working Blue is the only accent: it marks what you can act on, where you are and what you picked. Green, amber and red only ever carry a state (status, conflict, error).",
+        "section": "colors"
+      },
+      {
+        "name": "The Pair Rule",
+        "body": "In the interface a status is always dark text on its own tint, with a dot and a label. Saturated fills appear only in the 3D views, where no text sits on them.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Signal Rule",
+        "body": "Apart from the road's physical red/white objects, red means error, rejection or overlap, nothing else.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Numerals are tabular everywhere (set once on the body), so kilometers, dates and counts align. Never switch it off.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Family Rule",
+        "body": "No second typeface, no uppercase labels, no letter-spacing. Hierarchy comes from size, the 600 weight and Ink versus Slate.",
+        "section": "typography"
+      },
+      {
+        "name": "The Dot and Dash Rule",
+        "body": "US number and date formats (km 115.0; Dec 15, 2026), an unspaced en dash for ranges (km 115.0–120.6; Dec 15–Dec 17) and a spaced middle dot between facts on one line (A 10 · km 115.0–120.6 · towards AK Schönefeld).",
+        "section": "typography"
+      },
+      {
+        "name": "The Table-First Rule",
+        "body": "Lists lead with the table; a selected record opens in the aside beside it (with its own URL), never in a modal or a separate layout.",
+        "section": "layout"
+      },
+      {
+        "name": "The Buttons-in-View Rule",
+        "body": "At both target sizes the selected record's decision buttons are visible without scrolling the page.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Chrome Rule",
+        "body": "Panels, bars and buttons never carry a shadow at rest or a gradient. The only chrome shadow is the detail footer's \"more below\" hint.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Functional Depth Rule",
+        "body": "Every 3D view encodes data: km position, closed lanes as height, status as color, overlap as red. Each has a full-sentence text equivalent. The sign-in diorama is the one decorative scene, hidden from assistive technology and captioned \"Illustration · synthetic scene\".",
+        "section": "elevation"
+      },
+      {
+        "name": "The 8px Rule",
+        "body": "Every control and container uses 8px; pills only for status, counts and labels; the dialog is the only rounder surface.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do keep the table first and the details beside it in a 380px aside (320px at ≤1366px).",
+      "Do keep Sign out in the top bar, next to the signed-in user.",
+      "Do keep the label \"Reset demo data\" whole in the rail; let it wrap rather than truncate.",
+      "Do keep the route view head on one row (title, motorway select with numbers only, a subtitle with name and range that truncates, the toggle) and start the footnote line with the count of roadworks in view.",
+      "Do size the route view stage 132px above 1366px and 112px at or below, moving the perspective origin with it and clamping the callout inside the stage.",
+      "Do end the detail panel at the bottom of the window, measured from its real top, and show the footer shadow while more content sits below.",
+      "Do keep the table caption visually hidden but present as the table's accessible name.",
+      "Do order actions from least to most committal, with the primary on the right.",
+      "Do give every 3D view a full-sentence text equivalent, and label synthetic content (\"Demo data\", \"Illustration · synthetic scene\").",
+      "Do stop all motion under reduced motion: lane flow, lamp blink, skeleton shimmer and the block lift.",
+      "Do check every screen at 1440 × 900 and at 1280 × 720."
+    ],
+    "donts": [
+      "Don't add global search, Export, Overview or Route map views, or any other control without a feature behind it; keep one search box.",
+      "Don't add a second accent color or use green, amber or red as decoration.",
+      "Don't set text on the 3D status fills or use them as badge backgrounds; in the interface, status is dark text on its tint.",
+      "Don't give panels, bars or buttons a shadow at rest or any gradient.",
+      "Don't add advice lines, such as \"free from …\", to the conflict list; it states facts only.",
+      "Don't hyphenate table cells.",
+      "Don't make the route view stage lower than 112px.",
+      "Don't show an operator name or logo, or present synthetic data as real.",
+      "Don't use WebGL; the 3D views are CSS 3D and SVG.",
+      "Don't add uppercase labels, letter-spacing or a second typeface."
+    ]
+  }
+}
