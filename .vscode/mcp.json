@@ -1,0 +1,25 @@
+{
+  "servers": {
+    "playwright": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/node_modules/@playwright/mcp/cli.js",
+        "--browser",
+        "chrome",
+        "--isolated",
+        "--viewport-size",
+        "1280x720"
+      ]
+    },
+    "playwright-test": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "${workspaceFolder}/node_modules/@playwright/test/cli.js",
+        "run-test-mcp-server"
+      ]
+    }
+  },
+  "inputs": []
+}

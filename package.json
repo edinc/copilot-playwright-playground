@@ -1,0 +1,21 @@
+{
+  "name": "copilot-playwright-playground",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A practice app for UI testing with GitHub Copilot, the Playwright MCP server and the Playwright agents.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node --watch server.js",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/mcp": "0.0.86",
+    "@playwright/test": "1.65.2"
+  }
+}
